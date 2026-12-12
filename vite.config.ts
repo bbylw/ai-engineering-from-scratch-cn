@@ -1,6 +1,10 @@
 import { defineConfig } from "vite-plus";
 
+// GitHub Pages serves this project site under /<repo>/, so CI passes BASE_PATH.
+const basePath = process.env.BASE_PATH || "/";
+
 export default defineConfig({
+  base: basePath.endsWith("/") ? basePath : `${basePath}/`,
   server: { host: true, port: 3000 },
   preview: { host: true, port: 3000 },
   lint: {
