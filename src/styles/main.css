@@ -5,9 +5,14 @@
   --color-paper: #faf9f5;
   --color-ink: #1a1a1a;
   --color-accent: #3553ff;
-  --color-muted: #6b7280;
-  --color-surface: #f3f4f6;
-  --color-border: #e5e7eb;
+  --color-muted: #5b6472;
+  --color-faint: #8a93a3;
+  --color-surface: #f4f4f0;
+  --color-border: #e6e4dc;
+  --color-accent-soft: rgba(53, 83, 255, 0.08);
+  --shadow-card: 0 1px 2px rgba(26, 26, 26, 0.04), 0 8px 24px rgba(26, 26, 26, 0.05);
+  --shadow-lift: 0 2px 6px rgba(26, 26, 26, 0.06), 0 16px 36px rgba(53, 83, 255, 0.1);
+  --shadow-panel-open: 0 2px 6px rgba(26, 26, 26, 0.05), 0 20px 44px rgba(53, 83, 255, 0.08);
 
   --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
@@ -25,6 +30,29 @@
 :root {
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+::selection {
+  background: rgba(53, 83, 255, 0.18);
+  color: #1a1a1a;
+}
+
+/* ---- Section eyebrow: chapter label sits on a short rule ---- */
+main .font-mono.text-sm.text-accent,
+main .font-mono.text-sm.text-accent\/80 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  letter-spacing: 0.06em;
+}
+
+main .font-mono.text-sm.text-accent::before,
+main .font-mono.text-sm.text-accent\/80::before {
+  content: "";
+  width: 1.75rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
 }
 
 /* ---- Smooth Scrolling ---- */
@@ -131,8 +159,9 @@ body {
   position: relative;
   padding: 0.85rem 1rem;
   border-radius: 1rem;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #e6e4dc;
   background: #fff;
+  box-shadow: var(--shadow-card);
   color: #1a1a1a;
   text-decoration: none;
   font-size: 0.8125rem;
@@ -149,8 +178,8 @@ body {
 
 .flow-node:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(53, 83, 255, 0.08);
-  border-color: rgba(53, 83, 255, 0.25);
+  box-shadow: var(--shadow-lift);
+  border-color: rgba(53, 83, 255, 0.28);
 }
 
 .flow-node-num {
@@ -170,6 +199,7 @@ body {
 
 /* ---- Lesson Beat Cards ---- */
 .lesson-beat-card {
+  box-shadow: var(--shadow-card);
   transition:
     transform 0.25s var(--ease-out-expo),
     box-shadow 0.25s var(--ease-out-expo);
@@ -177,7 +207,7 @@ body {
 
 .lesson-beat-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  box-shadow: var(--shadow-lift);
 }
 
 .highlight-card {
@@ -187,6 +217,7 @@ body {
 
 /* ---- Option Cards ---- */
 .option-card {
+  box-shadow: var(--shadow-card);
   transition:
     transform 0.25s var(--ease-out-expo),
     box-shadow 0.25s var(--ease-out-expo);
@@ -194,11 +225,12 @@ body {
 
 .option-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  box-shadow: var(--shadow-lift);
 }
 
 /* ---- Artifact Cards ---- */
 .artifact-card {
+  box-shadow: var(--shadow-card);
   transition:
     transform 0.3s var(--ease-out-expo),
     box-shadow 0.3s var(--ease-out-expo),
@@ -207,15 +239,16 @@ body {
 
 .artifact-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 30px rgba(53, 83, 255, 0.08);
+  box-shadow: var(--shadow-lift);
   border-color: rgba(53, 83, 255, 0.2);
 }
 
 /* ---- Phase Accordion ---- */
 .phase-accordion {
-  border: 1px solid #e5e7eb;
+  border: 1px solid #e6e4dc;
   border-radius: 1rem;
   background: #fff;
+  box-shadow: var(--shadow-card);
   overflow: hidden;
   transition:
     border-color 0.3s var(--ease-out-expo),
@@ -223,12 +256,12 @@ body {
 }
 
 .phase-accordion:hover {
-  border-color: rgba(53, 83, 255, 0.2);
+  border-color: rgba(53, 83, 255, 0.22);
 }
 
 .phase-accordion.open {
-  border-color: rgba(53, 83, 255, 0.25);
-  box-shadow: 0 4px 24px rgba(53, 83, 255, 0.05);
+  border-color: rgba(53, 83, 255, 0.3);
+  box-shadow: var(--shadow-panel-open);
 }
 
 .phase-header {
@@ -267,6 +300,7 @@ body {
   height: 2.25rem;
   border-radius: 0.625rem;
   background: rgba(53, 83, 255, 0.08);
+  border: 1px solid rgba(53, 83, 255, 0.14);
   color: #3553ff;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
@@ -286,6 +320,12 @@ body {
   min-height: 2.5rem;
 }
 
+.phase-accordion.open .phase-number {
+  background: #3553ff;
+  color: #fff;
+  border-color: #3553ff;
+}
+
 .phase-title {
   font-weight: 600;
   font-size: 0.9375rem;
@@ -299,9 +339,13 @@ body {
 .phase-lesson-count {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
-  color: #4b5563;
+  color: #8a93a3;
   flex-shrink: 0;
   white-space: nowrap;
+}
+
+.phase-accordion.open .phase-lesson-count {
+  color: #3553ff;
 }
 
 .phase-desc {
@@ -353,7 +397,7 @@ body {
   overflow: hidden;
   min-height: 0;
   padding: 0 1.25rem 1.25rem;
-  border-top: 1px solid #f3f4f6;
+  border-top: 1px solid #f2f1ea;
 }
 
 .table-scroll {
@@ -375,21 +419,25 @@ body {
   padding: 0.5rem 0.75rem;
   font-size: 0.6875rem;
   font-weight: 600;
-  color: #4b5563;
+  color: #8a93a3;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  border-bottom: 1px solid #f3f4f6;
+  border-bottom: 1px solid #e6e4dc;
 }
 
 .lesson-table td {
   padding: 0.45rem 0.75rem;
-  border-bottom: 1px solid #f9fafb;
+  border-bottom: 1px solid #f2f1ea;
   vertical-align: middle;
   overflow-wrap: anywhere;
 }
 
 .lesson-table tr:hover td {
-  background: rgba(53, 83, 255, 0.015);
+  background: rgba(53, 83, 255, 0.025);
+}
+
+.lesson-table tr:last-child td {
+  border-bottom: none;
 }
 
 .lesson-link {
@@ -590,4 +638,131 @@ button:focus-visible,
 .back-to-top:hover {
   border-color: #3553ff;
   box-shadow: 0 4px 20px rgba(53, 83, 255, 0.12);
+}
+
+/* ---- UI polish: buttons, headings, tables, footer ---- */
+@layer components {
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition:
+      transform 0.2s var(--ease-out-expo),
+      box-shadow 0.25s var(--ease-out-expo),
+      background-color 0.2s,
+      border-color 0.2s,
+      color 0.2s;
+  }
+  .btn-primary {
+    background: linear-gradient(180deg, #2b2b2b, #1a1a1a);
+    color: #faf9f5;
+    box-shadow:
+      0 1px 2px rgba(26, 26, 26, 0.18),
+      0 10px 24px rgba(26, 26, 26, 0.12);
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow:
+      0 2px 4px rgba(26, 26, 26, 0.16),
+      0 16px 32px rgba(53, 83, 255, 0.18);
+  }
+  .btn-primary:active {
+    transform: translateY(0);
+  }
+  .btn-secondary {
+    background: #fff;
+    color: #1a1a1a;
+    border: 1px solid #e6e4dc;
+    box-shadow: var(--shadow-card);
+  }
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+    border-color: rgba(53, 83, 255, 0.3);
+    box-shadow: var(--shadow-lift);
+  }
+  .btn-secondary:active {
+    transform: translateY(0);
+  }
+  .btn-arrow {
+    transition: transform 0.2s var(--ease-out-expo);
+  }
+  a:hover > .btn-arrow {
+    transform: translateX(3px);
+  }
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+main section h2 {
+  letter-spacing: -0.02em;
+}
+main section[id],
+main section:has(> div > .font-mono.text-sm) {
+  scroll-margin-top: 5rem;
+}
+
+.stat-number {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* Generic content tables (start paths, sponsorship) */
+main table.w-full {
+  border: 1px solid #e6e4dc;
+  border-radius: 1rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+main table.w-full thead th {
+  background: #f8f7f2;
+  border-bottom: 1px solid #e6e4dc;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+main table.w-full tbody tr {
+  transition: background-color 0.15s;
+}
+main table.w-full tbody tr:hover {
+  background: rgba(53, 83, 255, 0.03);
+}
+main table.w-full tbody td {
+  border-bottom: 1px solid #f2f1ea;
+}
+main table.w-full tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Code windows and monospaced panels */
+main .rounded-2xl.border.border-border.bg-paper.overflow-hidden {
+  box-shadow: var(--shadow-card);
+}
+.p-4.rounded-2xl.bg-ink {
+  box-shadow: var(--shadow-card);
+}
+
+/* Footer */
+footer.site-footer {
+  background: linear-gradient(180deg, rgba(244, 244, 240, 0) 0%, #f4f4f0 55%);
+  border-top: 1px solid #e6e4dc;
+}
+footer.site-footer a {
+  text-underline-offset: 4px;
 }
