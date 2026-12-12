@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf9f5"/>
+  <rect x="80" y="90" width="1040" height="450" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="140" y="200" font-family="monospace" font-size="28" fill="#3553ff">542 节课 · 20 个阶段 · MIT 开源</text>
+  <text x="140" y="300" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#1a1a1a">构建 AI，从零开始</text>
+  <text x="140" y="380" font-family="sans-serif" font-size="34" fill="#6b7280">从线性代数到自主群体智能，亲手编写每一行代码。</text>
+  <text x="140" y="470" font-family="monospace" font-size="28" fill="#3553ff">Python · TypeScript · Rust · Julia · Go</text>
+</svg>
