@@ -1,3 +1,19 @@
+@import "tailwindcss";
+
+/* Theme tokens: Tailwind v4 reads these from @theme. */
+@theme {
+  --color-paper: #faf9f5;
+  --color-ink: #1a1a1a;
+  --color-accent: #3553ff;
+  --color-muted: #6b7280;
+  --color-surface: #f3f4f6;
+  --color-border: #e5e7eb;
+
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
+  --font-display: "DM Serif Display", "Noto Serif SC", Georgia, serif;
+}
+
 /* ============================================================
    AI Engineering from Scratch — 中文网站样式
    ============================================================ */
@@ -36,7 +52,7 @@ html {
 }
 
 .nav-link::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
@@ -111,7 +127,7 @@ html {
   border-radius: 0.5rem;
   background: rgba(53, 83, 255, 0.08);
   color: #3553ff;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   display: flex;
@@ -210,7 +226,7 @@ html {
   border-radius: 0.625rem;
   background: rgba(53, 83, 255, 0.08);
   color: #3553ff;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
   font-weight: 700;
   display: flex;
@@ -228,7 +244,7 @@ html {
 }
 
 .phase-lesson-count {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 0.75rem;
   color: #6b7280;
   flex-shrink: 0;
@@ -325,7 +341,7 @@ html {
 }
 
 .lesson-num {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 0.6875rem;
   color: #9ca3af;
   text-align: center;
@@ -377,7 +393,9 @@ pre::-webkit-scrollbar-thumb {
 .stagger-item {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.5s var(--ease-out-expo), transform 0.5s var(--ease-out-expo);
+  transition:
+    opacity 0.5s var(--ease-out-expo),
+    transform 0.5s var(--ease-out-expo);
 }
 
 .stagger-item.visible {
@@ -493,6 +511,10 @@ button:focus-visible {
 }
 
 @keyframes skeleton-shimmer {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
 }

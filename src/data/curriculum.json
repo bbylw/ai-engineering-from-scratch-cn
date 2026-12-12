@@ -1,0 +1,4025 @@
+{
+  "source": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/i18n/zh/README.md",
+  "total": 542,
+  "phases": [
+    {
+      "num": 0,
+      "title": "环境与工具",
+      "desc": "配好学习后续所有内容所需的环境与工具。",
+      "items": [
+        {
+          "num": "01",
+          "name": "开发环境",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/01-dev-environment/"
+        },
+        {
+          "num": "02",
+          "name": "Git 与协作",
+          "type": "learn",
+          "lang": "—",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/02-git-and-collaboration/"
+        },
+        {
+          "num": "03",
+          "name": "GPU 配置与云端环境",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/03-gpu-setup-and-cloud/"
+        },
+        {
+          "num": "04",
+          "name": "API 与密钥",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/04-apis-and-keys/"
+        },
+        {
+          "num": "05",
+          "name": "Jupyter Notebook",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/05-jupyter-notebooks/"
+        },
+        {
+          "num": "06",
+          "name": "Python 环境管理",
+          "type": "build",
+          "lang": "Shell",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/06-python-environments/"
+        },
+        {
+          "num": "07",
+          "name": "用于 AI 的 Docker",
+          "type": "build",
+          "lang": "Docker",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/07-docker-for-ai/"
+        },
+        {
+          "num": "08",
+          "name": "编辑器配置",
+          "type": "build",
+          "lang": "—",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/08-editor-setup/"
+        },
+        {
+          "num": "09",
+          "name": "数据管理",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/09-data-management/"
+        },
+        {
+          "num": "10",
+          "name": "终端与 Shell",
+          "type": "learn",
+          "lang": "—",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/10-terminal-and-shell/"
+        },
+        {
+          "num": "11",
+          "name": "用于 AI 的 Linux",
+          "type": "learn",
+          "lang": "—",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/11-linux-for-ai/"
+        },
+        {
+          "num": "12",
+          "name": "调试与性能分析",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/12-debugging-and-profiling/"
+        },
+        {
+          "num": "13",
+          "name": "面向 AI 工程的 Python",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/00-setup-and-tooling/13-python-for-ai-engineering/"
+        }
+      ]
+    },
+    {
+      "num": 1,
+      "title": "数学基础",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "线性代数直觉",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/01-linear-algebra-intuition/"
+        },
+        {
+          "num": "02",
+          "name": "向量、矩阵与基本运算",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/02-vectors-matrices-operations/"
+        },
+        {
+          "num": "03",
+          "name": "矩阵变换与特征值",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/03-matrix-transformations/"
+        },
+        {
+          "num": "04",
+          "name": "机器学习中的微积分：导数与梯度",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/04-calculus-for-ml/"
+        },
+        {
+          "num": "05",
+          "name": "链式法则与自动微分",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/05-chain-rule-and-autodiff/"
+        },
+        {
+          "num": "06",
+          "name": "概率与概率分布",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/06-probability-and-distributions/"
+        },
+        {
+          "num": "07",
+          "name": "贝叶斯定理与统计思维",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/07-bayes-theorem/"
+        },
+        {
+          "num": "08",
+          "name": "优化：梯度下降及其变体",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/08-optimization/"
+        },
+        {
+          "num": "09",
+          "name": "信息论：熵与 KL 散度",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/09-information-theory/"
+        },
+        {
+          "num": "10",
+          "name": "降维：PCA、t-SNE 与 UMAP",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/10-dimensionality-reduction/"
+        },
+        {
+          "num": "11",
+          "name": "奇异值分解",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/11-singular-value-decomposition/"
+        },
+        {
+          "num": "12",
+          "name": "张量运算",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/12-tensor-operations/"
+        },
+        {
+          "num": "13",
+          "name": "数值稳定性",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/13-numerical-stability/"
+        },
+        {
+          "num": "14",
+          "name": "范数与距离",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/14-norms-and-distances/"
+        },
+        {
+          "num": "15",
+          "name": "机器学习中的统计学",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/15-statistics-for-ml/"
+        },
+        {
+          "num": "16",
+          "name": "采样方法",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/16-sampling-methods/"
+        },
+        {
+          "num": "17",
+          "name": "线性方程组",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/17-linear-systems/"
+        },
+        {
+          "num": "18",
+          "name": "凸优化",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/18-convex-optimization/"
+        },
+        {
+          "num": "19",
+          "name": "AI 中的复数",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/19-complex-numbers/"
+        },
+        {
+          "num": "20",
+          "name": "傅里叶变换",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/20-fourier-transform/"
+        },
+        {
+          "num": "21",
+          "name": "机器学习中的图论",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/21-graph-theory/"
+        },
+        {
+          "num": "22",
+          "name": "随机过程",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations/22-stochastic-processes/"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "机器学习基础",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "什么是机器学习",
+          "type": "learn",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/01-what-is-machine-learning/"
+        },
+        {
+          "num": "02",
+          "name": "从零实现线性回归",
+          "type": "build",
+          "lang": "Python, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/02-linear-regression/"
+        },
+        {
+          "num": "03",
+          "name": "逻辑回归与分类",
+          "type": "build",
+          "lang": "Python, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/03-logistic-regression/"
+        },
+        {
+          "num": "04",
+          "name": "决策树与随机森林",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/04-decision-trees/"
+        },
+        {
+          "num": "05",
+          "name": "支持向量机",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/05-support-vector-machines/"
+        },
+        {
+          "num": "06",
+          "name": "KNN 与距离度量",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/06-knn-and-distances/"
+        },
+        {
+          "num": "07",
+          "name": "无监督学习：K-Means 与 DBSCAN",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/07-unsupervised-learning/"
+        },
+        {
+          "num": "08",
+          "name": "特征工程与特征选择",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/08-feature-engineering/"
+        },
+        {
+          "num": "09",
+          "name": "模型评估：指标与交叉验证",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/09-model-evaluation/"
+        },
+        {
+          "num": "10",
+          "name": "偏差、方差与学习曲线",
+          "type": "learn",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/10-bias-variance/"
+        },
+        {
+          "num": "11",
+          "name": "集成学习：Boosting、Bagging 与 Stacking",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/11-ensemble-methods/"
+        },
+        {
+          "num": "12",
+          "name": "超参数调优",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/12-hyperparameter-tuning/"
+        },
+        {
+          "num": "13",
+          "name": "机器学习流水线与实验追踪",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/13-ml-pipelines/"
+        },
+        {
+          "num": "14",
+          "name": "朴素贝叶斯",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/14-naive-bayes/"
+        },
+        {
+          "num": "15",
+          "name": "时间序列基础",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/15-time-series/"
+        },
+        {
+          "num": "16",
+          "name": "异常检测",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/16-anomaly-detection/"
+        },
+        {
+          "num": "17",
+          "name": "处理类别不平衡数据",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/17-imbalanced-data/"
+        },
+        {
+          "num": "18",
+          "name": "特征选择",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/18-feature-selection/"
+        },
+        {
+          "num": "19",
+          "name": "机器学习系统设计：从问题到已部署模型",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/19-ml-system-design/"
+        },
+        {
+          "num": "20",
+          "name": "生产环境中的模型监控：数据漂移与概念漂移",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/20-model-monitoring-and-drift/"
+        },
+        {
+          "num": "21",
+          "name": "特征存储与训练-服务偏差",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals/21-feature-stores-and-training-serving-skew/"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "深度学习核心",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "感知机：神经网络的起点",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/01-the-perceptron/"
+        },
+        {
+          "num": "02",
+          "name": "多层网络与前向传播",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/02-multi-layer-networks/"
+        },
+        {
+          "num": "03",
+          "name": "从零实现反向传播",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/03-backpropagation/"
+        },
+        {
+          "num": "04",
+          "name": "激活函数：ReLU、Sigmoid、GELU 及其作用",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/04-activation-functions/"
+        },
+        {
+          "num": "05",
+          "name": "损失函数：MSE、交叉熵与对比损失",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/05-loss-functions/"
+        },
+        {
+          "num": "06",
+          "name": "优化器：SGD、动量、Adam 与 AdamW",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/06-optimizers/"
+        },
+        {
+          "num": "07",
+          "name": "正则化：Dropout、权重衰减与 BatchNorm",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/07-regularization/"
+        },
+        {
+          "num": "08",
+          "name": "权重初始化与训练稳定性",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/08-weight-initialization/"
+        },
+        {
+          "num": "09",
+          "name": "学习率调度与预热",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/09-learning-rate-schedules/"
+        },
+        {
+          "num": "10",
+          "name": "构建自己的迷你框架",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/10-mini-framework/"
+        },
+        {
+          "num": "11",
+          "name": "PyTorch 入门",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/11-intro-to-pytorch/"
+        },
+        {
+          "num": "12",
+          "name": "JAX 入门",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/12-intro-to-jax/"
+        },
+        {
+          "num": "13",
+          "name": "神经网络调试",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/03-deep-learning-core/13-debugging-neural-networks/"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "计算机视觉",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "图像基础：像素、通道与色彩空间",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/01-image-fundamentals/"
+        },
+        {
+          "num": "02",
+          "name": "从零实现卷积",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/02-convolutions-from-scratch/"
+        },
+        {
+          "num": "03",
+          "name": "卷积神经网络：从 LeNet 到 ResNet",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/03-cnns-lenet-to-resnet/"
+        },
+        {
+          "num": "04",
+          "name": "图像分类",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/04-image-classification/"
+        },
+        {
+          "num": "05",
+          "name": "迁移学习与微调",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/05-transfer-learning/"
+        },
+        {
+          "num": "06",
+          "name": "从零实现 YOLO 目标检测",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/06-object-detection-yolo/"
+        },
+        {
+          "num": "07",
+          "name": "语义分割：U-Net",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/07-semantic-segmentation-unet/"
+        },
+        {
+          "num": "08",
+          "name": "实例分割：Mask R-CNN",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/08-instance-segmentation-mask-rcnn/"
+        },
+        {
+          "num": "09",
+          "name": "图像生成：GAN",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/09-image-generation-gans/"
+        },
+        {
+          "num": "10",
+          "name": "图像生成：扩散模型",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/10-image-generation-diffusion/"
+        },
+        {
+          "num": "11",
+          "name": "Stable Diffusion：架构与微调",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/11-stable-diffusion/"
+        },
+        {
+          "num": "12",
+          "name": "视频理解：时序建模",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/12-video-understanding/"
+        },
+        {
+          "num": "13",
+          "name": "3D 视觉：点云与 NeRF",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/13-3d-vision-nerf/"
+        },
+        {
+          "num": "14",
+          "name": "视觉 Transformer（ViT）",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/14-vision-transformers/"
+        },
+        {
+          "num": "15",
+          "name": "实时视觉：边缘部署",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/15-real-time-edge/"
+        },
+        {
+          "num": "16",
+          "name": "构建完整的视觉处理流水线",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/16-vision-pipeline-capstone/"
+        },
+        {
+          "num": "17",
+          "name": "自监督视觉学习：SimCLR、DINO 与 MAE",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/17-self-supervised-vision/"
+        },
+        {
+          "num": "18",
+          "name": "开放词表视觉：CLIP",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/18-open-vocab-clip/"
+        },
+        {
+          "num": "19",
+          "name": "OCR 与文档理解",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/19-ocr-document-understanding/"
+        },
+        {
+          "num": "20",
+          "name": "图像检索与度量学习",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/20-image-retrieval-metric/"
+        },
+        {
+          "num": "21",
+          "name": "关键点检测与姿态估计",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/21-keypoint-pose/"
+        },
+        {
+          "num": "22",
+          "name": "从零实现 3D 高斯泼溅",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/22-3d-gaussian-splatting/"
+        },
+        {
+          "num": "23",
+          "name": "扩散 Transformer 与矫正流",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/23-diffusion-transformers-rectified-flow/"
+        },
+        {
+          "num": "24",
+          "name": "SAM 3 与开放词表分割",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/24-sam3-open-vocab-segmentation/"
+        },
+        {
+          "num": "25",
+          "name": "视觉语言模型（ViT-MLP-LLM）",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/25-vision-language-models/"
+        },
+        {
+          "num": "26",
+          "name": "单目深度与几何估计",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/26-monocular-depth/"
+        },
+        {
+          "num": "27",
+          "name": "多目标跟踪与视频记忆",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/27-multi-object-tracking/"
+        },
+        {
+          "num": "28",
+          "name": "世界模型与视频扩散",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision/28-world-models-video-diffusion/"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "自然语言处理：从基础到进阶",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "文本处理：分词、词干提取与词形还原",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/01-text-processing/"
+        },
+        {
+          "num": "02",
+          "name": "词袋模型、TF-IDF 与文本表示",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/02-bag-of-words-tfidf/"
+        },
+        {
+          "num": "03",
+          "name": "词嵌入：从零实现 Word2Vec",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/03-word-embeddings-word2vec/"
+        },
+        {
+          "num": "04",
+          "name": "GloVe、FastText 与子词嵌入",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/04-glove-fasttext-subword/"
+        },
+        {
+          "num": "05",
+          "name": "情感分析",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/05-sentiment-analysis/"
+        },
+        {
+          "num": "06",
+          "name": "命名实体识别（NER）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/06-named-entity-recognition/"
+        },
+        {
+          "num": "07",
+          "name": "词性标注与句法解析",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/07-pos-tagging-parsing/"
+        },
+        {
+          "num": "08",
+          "name": "文本分类：用于文本的 CNN 与 RNN",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/08-cnns-rnns-for-text/"
+        },
+        {
+          "num": "09",
+          "name": "序列到序列模型",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/09-sequence-to-sequence/"
+        },
+        {
+          "num": "10",
+          "name": "注意力机制：关键突破",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/10-attention-mechanism/"
+        },
+        {
+          "num": "11",
+          "name": "机器翻译",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/11-machine-translation/"
+        },
+        {
+          "num": "12",
+          "name": "文本摘要",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/12-text-summarization/"
+        },
+        {
+          "num": "13",
+          "name": "问答系统",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/13-question-answering/"
+        },
+        {
+          "num": "14",
+          "name": "信息检索与搜索",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/14-information-retrieval-search/"
+        },
+        {
+          "num": "15",
+          "name": "主题建模：LDA 与 BERTopic",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/15-topic-modeling/"
+        },
+        {
+          "num": "16",
+          "name": "文本生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/16-text-generation-pre-transformer/"
+        },
+        {
+          "num": "17",
+          "name": "聊天机器人：从规则系统到神经网络",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/17-chatbots-rule-to-neural/"
+        },
+        {
+          "num": "18",
+          "name": "多语言自然语言处理",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/18-multilingual-nlp/"
+        },
+        {
+          "num": "19",
+          "name": "子词分词：BPE、WordPiece、Unigram 与 SentencePiece",
+          "type": "learn",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/19-subword-tokenization/"
+        },
+        {
+          "num": "20",
+          "name": "结构化输出与约束解码",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/20-structured-outputs-constrained-decoding/"
+        },
+        {
+          "num": "21",
+          "name": "自然语言推理（NLI）与文本蕴含",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/21-nli-textual-entailment/"
+        },
+        {
+          "num": "22",
+          "name": "深入理解嵌入模型",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/22-embedding-models-deep-dive/"
+        },
+        {
+          "num": "23",
+          "name": "用于 RAG 的文本切块策略",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/23-chunking-strategies-rag/"
+        },
+        {
+          "num": "24",
+          "name": "共指消解",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/24-coreference-resolution/"
+        },
+        {
+          "num": "25",
+          "name": "实体链接与消歧",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/25-entity-linking/"
+        },
+        {
+          "num": "26",
+          "name": "关系抽取与知识图谱构建",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/26-relation-extraction-kg/"
+        },
+        {
+          "num": "27",
+          "name": "LLM 评估：RAGAS、DeepEval 与 G-Eval",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/27-llm-evaluation-frameworks/"
+        },
+        {
+          "num": "28",
+          "name": "长上下文评估：NIAH、RULER、LongBench 与 MRCR",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/28-long-context-evaluation/"
+        },
+        {
+          "num": "29",
+          "name": "对话状态跟踪",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/05-nlp-foundations-to-advanced/29-dialogue-state-tracking/"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "语音与音频",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "音频基础：波形、采样与 FFT",
+          "type": "learn",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/01-audio-fundamentals/"
+        },
+        {
+          "num": "02",
+          "name": "频谱图、梅尔刻度与音频特征",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/02-spectrograms-mel-features/"
+        },
+        {
+          "num": "03",
+          "name": "音频分类",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/03-audio-classification/"
+        },
+        {
+          "num": "04",
+          "name": "语音识别（ASR）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/04-speech-recognition-asr/"
+        },
+        {
+          "num": "05",
+          "name": "Whisper：架构与微调",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/05-whisper-architecture-finetuning/"
+        },
+        {
+          "num": "06",
+          "name": "说话人识别与验证",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/06-speaker-recognition-verification/"
+        },
+        {
+          "num": "07",
+          "name": "文本转语音（TTS）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/07-text-to-speech/"
+        },
+        {
+          "num": "08",
+          "name": "声音克隆与声音转换",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/08-voice-cloning-conversion/"
+        },
+        {
+          "num": "09",
+          "name": "音乐生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/09-music-generation/"
+        },
+        {
+          "num": "10",
+          "name": "音频语言模型",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/10-audio-language-models/"
+        },
+        {
+          "num": "11",
+          "name": "实时音频处理",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/11-real-time-audio-processing/"
+        },
+        {
+          "num": "12",
+          "name": "构建语音助手流水线",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/12-voice-assistant-pipeline/"
+        },
+        {
+          "num": "13",
+          "name": "神经音频编解码器：EnCodec、SNAC、Mimi 与 DAC",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/13-neural-audio-codecs/"
+        },
+        {
+          "num": "14",
+          "name": "语音活动检测与轮次管理",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/14-voice-activity-detection-turn-taking/"
+        },
+        {
+          "num": "15",
+          "name": "流式语音到语音：Moshi 与 Hibiki",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/15-streaming-speech-to-speech-moshi-hibiki/"
+        },
+        {
+          "num": "16",
+          "name": "语音反欺骗与音频水印",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/16-anti-spoofing-audio-watermarking/"
+        },
+        {
+          "num": "17",
+          "name": "音频评估：WER、MOS、MMAU 与排行榜",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio/17-audio-evaluation-metrics/"
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "深入理解 Transformer",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "为什么需要 Transformer：RNN 的局限",
+          "type": "learn",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/01-why-transformers/"
+        },
+        {
+          "num": "02",
+          "name": "从零实现自注意力",
+          "type": "build",
+          "lang": "Python, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/02-self-attention-from-scratch/"
+        },
+        {
+          "num": "03",
+          "name": "多头注意力",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/03-multi-head-attention/"
+        },
+        {
+          "num": "04",
+          "name": "位置编码：正弦编码、RoPE 与 ALiBi",
+          "type": "build",
+          "lang": "Python, Rust, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/04-positional-encoding/"
+        },
+        {
+          "num": "05",
+          "name": "完整 Transformer：编码器与解码器",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/05-full-transformer/"
+        },
+        {
+          "num": "06",
+          "name": "BERT：掩码语言建模",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/06-bert-masked-language-modeling/"
+        },
+        {
+          "num": "07",
+          "name": "GPT：因果语言建模",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/07-gpt-causal-language-modeling/"
+        },
+        {
+          "num": "08",
+          "name": "T5 与 BART：编码器—解码器模型",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/08-t5-bart-encoder-decoder/"
+        },
+        {
+          "num": "09",
+          "name": "视觉 Transformer（ViT）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/09-vision-transformers/"
+        },
+        {
+          "num": "10",
+          "name": "音频 Transformer：Whisper 架构",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/10-audio-transformers-whisper/"
+        },
+        {
+          "num": "11",
+          "name": "混合专家模型（MoE）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/11-mixture-of-experts/"
+        },
+        {
+          "num": "12",
+          "name": "KV 缓存、FlashAttention 与推理优化",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/12-kv-cache-flash-attention/"
+        },
+        {
+          "num": "13",
+          "name": "缩放定律",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/13-scaling-laws/"
+        },
+        {
+          "num": "14",
+          "name": "从零构建 Transformer",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/14-build-a-transformer-capstone/"
+        },
+        {
+          "num": "15",
+          "name": "注意力变体：滑动窗口、稀疏与差分注意力",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/15-attention-variants/"
+        },
+        {
+          "num": "16",
+          "name": "推测解码：草稿、验证与重复",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive/16-speculative-decoding/"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "生成式 AI",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "生成模型：分类与历史",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/01-generative-models-taxonomy-history/"
+        },
+        {
+          "num": "02",
+          "name": "自动编码器与 VAE",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/02-autoencoders-vae/"
+        },
+        {
+          "num": "03",
+          "name": "GAN：生成器与判别器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/03-gans-generator-discriminator/"
+        },
+        {
+          "num": "04",
+          "name": "条件 GAN 与 Pix2Pix",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/04-conditional-gans-pix2pix/"
+        },
+        {
+          "num": "05",
+          "name": "StyleGAN",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/05-stylegan/"
+        },
+        {
+          "num": "06",
+          "name": "扩散模型：从零实现 DDPM",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/06-diffusion-ddpm-from-scratch/"
+        },
+        {
+          "num": "07",
+          "name": "潜空间扩散与 Stable Diffusion",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/07-latent-diffusion-stable-diffusion/"
+        },
+        {
+          "num": "08",
+          "name": "ControlNet、LoRA 与条件控制",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/08-controlnet-lora-conditioning/"
+        },
+        {
+          "num": "09",
+          "name": "局部修复、画布扩展与图像编辑",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/09-inpainting-outpainting-editing/"
+        },
+        {
+          "num": "10",
+          "name": "视频生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/10-video-generation/"
+        },
+        {
+          "num": "11",
+          "name": "音频生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/11-audio-generation/"
+        },
+        {
+          "num": "12",
+          "name": "3D 内容生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/12-3d-generation/"
+        },
+        {
+          "num": "13",
+          "name": "流匹配与矫正流",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/13-flow-matching-rectified-flows/"
+        },
+        {
+          "num": "14",
+          "name": "生成效果评估：FID 与 CLIP Score",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/14-evaluation-fid-clip-score/"
+        },
+        {
+          "num": "19",
+          "name": "视觉自回归建模（VAR）：下一尺度预测",
+          "type": "build",
+          "lang": "Python, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai/19-visual-autoregressive-var/"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "强化学习",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "马尔可夫决策过程：状态、动作与奖励",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/01-mdps-states-actions-rewards/"
+        },
+        {
+          "num": "02",
+          "name": "动态规划",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/02-dynamic-programming/"
+        },
+        {
+          "num": "03",
+          "name": "蒙特卡洛方法",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/03-monte-carlo-methods/"
+        },
+        {
+          "num": "04",
+          "name": "Q-Learning 与 SARSA",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/04-q-learning-sarsa/"
+        },
+        {
+          "num": "05",
+          "name": "深度 Q 网络（DQN）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/05-dqn/"
+        },
+        {
+          "num": "06",
+          "name": "策略梯度：REINFORCE",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/06-policy-gradients-reinforce/"
+        },
+        {
+          "num": "07",
+          "name": "Actor-Critic：A2C 与 A3C",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/07-actor-critic-a2c-a3c/"
+        },
+        {
+          "num": "08",
+          "name": "PPO",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/08-ppo/"
+        },
+        {
+          "num": "09",
+          "name": "奖励建模与 RLHF",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/09-reward-modeling-rlhf/"
+        },
+        {
+          "num": "10",
+          "name": "多智能体强化学习",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/10-multi-agent-rl/"
+        },
+        {
+          "num": "11",
+          "name": "仿真到现实迁移",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/11-sim-to-real-transfer/"
+        },
+        {
+          "num": "12",
+          "name": "面向游戏的强化学习",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/09-reinforcement-learning/12-rl-for-games/"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "从零构建大语言模型",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "分词器：BPE、WordPiece 与 SentencePiece",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/01-tokenizers/"
+        },
+        {
+          "num": "02",
+          "name": "从零构建分词器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/02-building-a-tokenizer/"
+        },
+        {
+          "num": "03",
+          "name": "预训练数据流水线",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/03-data-pipelines/"
+        },
+        {
+          "num": "04",
+          "name": "预训练迷你 GPT（124M）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/04-pre-training-mini-gpt/"
+        },
+        {
+          "num": "05",
+          "name": "分布式训练：FSDP 与 DeepSpeed",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/05-scaling-distributed/"
+        },
+        {
+          "num": "06",
+          "name": "指令微调：SFT",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/06-instruction-tuning-sft/"
+        },
+        {
+          "num": "07",
+          "name": "RLHF：奖励模型与 PPO",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/07-rlhf/"
+        },
+        {
+          "num": "08",
+          "name": "DPO：直接偏好优化",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/08-dpo/"
+        },
+        {
+          "num": "09",
+          "name": "宪法式 AI 与自我改进",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/09-constitutional-ai-self-improvement/"
+        },
+        {
+          "num": "10",
+          "name": "模型评估：基准与评测",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/10-evaluation/"
+        },
+        {
+          "num": "11",
+          "name": "量化：INT8、GPTQ、AWQ 与 GGUF",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/11-quantization/"
+        },
+        {
+          "num": "12",
+          "name": "推理优化",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/12-inference-optimization/"
+        },
+        {
+          "num": "13",
+          "name": "构建完整的 LLM 流水线",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/13-building-complete-llm-pipeline/"
+        },
+        {
+          "num": "14",
+          "name": "开放模型：架构解析",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/14-open-models-architecture-walkthroughs/"
+        },
+        {
+          "num": "15",
+          "name": "推测解码与 EAGLE-3",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/15-speculative-decoding-eagle3/"
+        },
+        {
+          "num": "16",
+          "name": "差分注意力（V2）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/16-differential-attention-v2/"
+        },
+        {
+          "num": "17",
+          "name": "原生稀疏注意力（DeepSeek NSA）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/17-native-sparse-attention/"
+        },
+        {
+          "num": "18",
+          "name": "多 Token 预测（MTP）",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/18-multi-token-prediction/"
+        },
+        {
+          "num": "19",
+          "name": "DualPipe 并行",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/19-dualpipe-parallelism/"
+        },
+        {
+          "num": "20",
+          "name": "DeepSeek-V3 架构解析",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/20-deepseek-v3-walkthrough/"
+        },
+        {
+          "num": "21",
+          "name": "Jamba：SSM 与 Transformer 混合架构",
+          "type": "learn",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/21-jamba-hybrid-ssm-transformer/"
+        },
+        {
+          "num": "22",
+          "name": "异步与 Hogwild! 推理",
+          "type": "build",
+          "lang": "Python, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/22-async-hogwild-inference/"
+        },
+        {
+          "num": "25",
+          "name": "推测解码与 EAGLE",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/25-speculative-decoding/"
+        },
+        {
+          "num": "34",
+          "name": "梯度检查点与激活值重计算",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch/34-gradient-checkpointing/"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "title": "大语言模型工程",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "提示词工程：技巧与模式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/01-prompt-engineering/"
+        },
+        {
+          "num": "02",
+          "name": "少样本学习、思维链与思维树",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/02-few-shot-cot/"
+        },
+        {
+          "num": "03",
+          "name": "结构化输出",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/03-structured-outputs/"
+        },
+        {
+          "num": "04",
+          "name": "嵌入与向量表示",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/04-embeddings/"
+        },
+        {
+          "num": "05",
+          "name": "上下文工程",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/05-context-engineering/"
+        },
+        {
+          "num": "06",
+          "name": "RAG：检索增强生成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/06-rag/"
+        },
+        {
+          "num": "07",
+          "name": "高级 RAG：切块与重排序",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/07-advanced-rag/"
+        },
+        {
+          "num": "08",
+          "name": "使用 LoRA 与 QLoRA 微调",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/08-fine-tuning-lora/"
+        },
+        {
+          "num": "09",
+          "name": "函数调用与工具使用",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/09-function-calling/"
+        },
+        {
+          "num": "10",
+          "name": "评估与测试",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/10-evaluation/"
+        },
+        {
+          "num": "11",
+          "name": "缓存、速率限制与成本",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/11-caching-cost/"
+        },
+        {
+          "num": "12",
+          "name": "护栏与安全",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/12-guardrails/"
+        },
+        {
+          "num": "13",
+          "name": "构建生产级 LLM 应用",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/13-production-app/"
+        },
+        {
+          "num": "14",
+          "name": "模型上下文协议（MCP）",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/14-model-context-protocol/"
+        },
+        {
+          "num": "15",
+          "name": "提示词缓存与上下文缓存",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/15-prompt-caching/"
+        },
+        {
+          "num": "16",
+          "name": "智能体状态机：图、节点与检查点",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/16-langgraph-state-machines/"
+        },
+        {
+          "num": "17",
+          "name": "智能体框架的权衡",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/17-agent-framework-tradeoffs/"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "title": "多模态 AI",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "视觉 Transformer 与图像块 Token 原语",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/01-vision-transformer-patch-tokens/"
+        },
+        {
+          "num": "02",
+          "name": "CLIP 与对比式视觉语言预训练",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/02-clip-contrastive-pretraining/"
+        },
+        {
+          "num": "03",
+          "name": "BLIP-2 的 Q-Former 模态桥梁",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/03-blip2-qformer-bridge/"
+        },
+        {
+          "num": "04",
+          "name": "Flamingo 与门控交叉注意力",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/04-flamingo-gated-cross-attention/"
+        },
+        {
+          "num": "05",
+          "name": "LLaVA 与视觉指令微调",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/05-llava-visual-instruction-tuning/"
+        },
+        {
+          "num": "06",
+          "name": "任意分辨率视觉：Patch-n'-Pack 与 NaFlex",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/06-any-resolution-patch-n-pack/"
+        },
+        {
+          "num": "07",
+          "name": "开放权重 VLM 实践：真正重要的因素",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/07-open-weight-vlm-recipes/"
+        },
+        {
+          "num": "08",
+          "name": "LLaVA-OneVision：单图、多图与视频",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/08-llava-onevision-single-multi-video/"
+        },
+        {
+          "num": "09",
+          "name": "Qwen-VL 系列与动态帧率视频",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/09-qwen-vl-family-dynamic-fps/"
+        },
+        {
+          "num": "10",
+          "name": "InternVL3 的原生多模态预训练",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/10-internvl3-native-multimodal/"
+        },
+        {
+          "num": "11",
+          "name": "Chameleon：早期融合的纯 Token 架构",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/11-chameleon-early-fusion-tokens/"
+        },
+        {
+          "num": "12",
+          "name": "Emu3：用于生成的下一 Token 预测",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/12-emu3-next-token-for-generation/"
+        },
+        {
+          "num": "13",
+          "name": "Transfusion：自回归与扩散结合",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/13-transfusion-autoregressive-diffusion/"
+        },
+        {
+          "num": "14",
+          "name": "Show-o：统一的离散扩散模型",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/14-show-o-discrete-diffusion-unified/"
+        },
+        {
+          "num": "15",
+          "name": "Janus-Pro：解耦的编码器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/15-janus-pro-decoupled-encoders/"
+        },
+        {
+          "num": "16",
+          "name": "MIO：任意模态到任意模态的流式处理",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/16-mio-any-to-any-streaming/"
+        },
+        {
+          "num": "17",
+          "name": "视频语言模型的时间定位",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/17-video-language-temporal-grounding/"
+        },
+        {
+          "num": "18",
+          "name": "百万 Token 上下文中的长视频",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/18-long-video-million-token/"
+        },
+        {
+          "num": "19",
+          "name": "音频语言模型：从 Whisper 到 AF3",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/19-audio-language-whisper-to-af3/"
+        },
+        {
+          "num": "20",
+          "name": "全模态模型：Thinker-Talker 流式架构",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/20-omni-models-thinker-talker/"
+        },
+        {
+          "num": "21",
+          "name": "具身视觉语言动作模型：RT-2、OpenVLA、π0 与 GR00T",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/21-embodied-vlas-openvla-pi0-groot/"
+        },
+        {
+          "num": "22",
+          "name": "文档与图表理解",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/22-document-diagram-understanding/"
+        },
+        {
+          "num": "23",
+          "name": "ColPali：以视觉为核心的文档 RAG",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/23-colpali-vision-native-rag/"
+        },
+        {
+          "num": "24",
+          "name": "多模态 RAG 与跨模态检索",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/24-multimodal-rag-cross-modal/"
+        },
+        {
+          "num": "25",
+          "name": "多模态智能体与计算机操作（综合项目）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/12-multimodal-ai/25-multimodal-agents-computer-use/"
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "title": "工具与协议",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "工具接口",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/01-the-tool-interface/"
+        },
+        {
+          "num": "02",
+          "name": "深入理解函数调用",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/02-function-calling-deep-dive/"
+        },
+        {
+          "num": "03",
+          "name": "并行与流式工具调用",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/03-parallel-and-streaming-tool-calls/"
+        },
+        {
+          "num": "04",
+          "name": "结构化输出",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/04-structured-output/"
+        },
+        {
+          "num": "05",
+          "name": "工具 Schema 设计",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/05-tool-schema-design/"
+        },
+        {
+          "num": "06",
+          "name": "MCP 基础：无状态请求与 JSON-RPC",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/06-mcp-fundamentals/"
+        },
+        {
+          "num": "07",
+          "name": "构建 MCP 服务器：无状态 Python 与 TypeScript",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/07-building-an-mcp-server/"
+        },
+        {
+          "num": "08",
+          "name": "构建 MCP 客户端：发现、路由与新旧协议兼容",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/08-building-an-mcp-client/"
+        },
+        {
+          "num": "09",
+          "name": "MCP 传输：stdio 与无状态 Streamable HTTP",
+          "type": "learn",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/09-mcp-transports/"
+        },
+        {
+          "num": "10",
+          "name": "MCP 资源与提示词：无状态服务器的可寻址上下文",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/10-mcp-resources-and-prompts/"
+        },
+        {
+          "num": "11",
+          "name": "MCP 模型输入：Sampling 迁移与无状态 MRTR",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/11-mcp-sampling/"
+        },
+        {
+          "num": "12",
+          "name": "显式范围与无状态信息征询",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/12-mcp-roots-and-elicitation/"
+        },
+        {
+          "num": "13",
+          "name": "MCP Tasks 扩展：在无状态核心上持久执行任务",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/13-mcp-async-tasks/"
+        },
+        {
+          "num": "14",
+          "name": "无状态协议上的 MCP Apps",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/14-mcp-apps/"
+        },
+        {
+          "num": "15",
+          "name": "MCP 安全：被污染的元数据、路由与 MRTR 状态",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/15-mcp-security-tool-poisoning/"
+        },
+        {
+          "num": "16",
+          "name": "MCP 授权：CIMD、签发者绑定、PKCE 与逐步提权",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/16-mcp-security-oauth-2-1/"
+        },
+        {
+          "num": "17",
+          "name": "无状态 MCP 网关与注册表准入",
+          "type": "learn",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/17-mcp-gateways-and-registries/"
+        },
+        {
+          "num": "18",
+          "name": "生产环境中的 MCP 认证：签发者绑定的注册与令牌",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/18-mcp-auth-production/"
+        },
+        {
+          "num": "19",
+          "name": "A2A 协议",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/19-a2a-protocol/"
+        },
+        {
+          "num": "20",
+          "name": "OpenTelemetry GenAI",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/20-opentelemetry-genai/"
+        },
+        {
+          "num": "21",
+          "name": "LLM 路由层",
+          "type": "learn",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/21-llm-routing-layer/"
+        },
+        {
+          "num": "22",
+          "name": "Agent Skills：可移植契约与运行时边界",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/22-skills-and-agent-sdks/"
+        },
+        {
+          "num": "23",
+          "name": "综合项目：无状态工具生态",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/23-capstone-tool-ecosystem/"
+        },
+        {
+          "num": "24",
+          "name": "技能发现与渐进式披露",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/24-skill-discovery-and-progressive-disclosure/"
+        },
+        {
+          "num": "25",
+          "name": "技能调用与路由",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/25-skill-invocation-and-routing/"
+        },
+        {
+          "num": "26",
+          "name": "技能权限、沙盒与信任",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/26-skill-permissions-sandboxes-and-trust/"
+        },
+        {
+          "num": "27",
+          "name": "技能评估、打包与可移植性",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/27-skill-evals-packaging-and-portability/"
+        },
+        {
+          "num": "28",
+          "name": "MCP 工具契约与内容",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/28-mcp-tool-contracts-and-content/"
+        },
+        {
+          "num": "29",
+          "name": "MCP 可靠性：取消与流量控制",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/29-mcp-reliability-cancellation-and-flow-control/"
+        },
+        {
+          "num": "30",
+          "name": "MCP 注册表供应链：准入、漂移与回滚",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/30-mcp-registry-supply-chain-and-drift/"
+        },
+        {
+          "num": "31",
+          "name": "MCP 一致性工程：版本、证据与运维",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/31-mcp-conformance-versioning-and-operations/"
+        },
+        {
+          "num": "32",
+          "name": "程序解剖：从零读懂 ELF",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/32-program-anatomy-elf-from-scratch/"
+        },
+        {
+          "num": "33",
+          "name": "反汇编与控制流图",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/33-disassembly-and-control-flow/"
+        },
+        {
+          "num": "34",
+          "name": "把机器码提升为伪代码",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/34-lifting-to-pseudocode/"
+        },
+        {
+          "num": "35",
+          "name": "二进制分析中的证据、置信度与未知项",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/35-evidence-confidence-and-unknowns/"
+        },
+        {
+          "num": "36",
+          "name": "重建程序并证明等价",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/36-rebuild-and-prove-equal/"
+        },
+        {
+          "num": "37",
+          "name": "逆向工程全景",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/37-the-reverse-engineering-landscape/"
+        },
+        {
+          "num": "38",
+          "name": "调用约定与栈帧",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/38-calling-conventions-and-stack-frames/"
+        },
+        {
+          "num": "39",
+          "name": "编译器惯用法与优化",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/39-compiler-idioms-and-optimization/"
+        },
+        {
+          "num": "40",
+          "name": "链接、加载与去符号二进制",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/40-linking-loading-and-stripped-binaries/"
+        },
+        {
+          "num": "41",
+          "name": "恢复数据与类型",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/41-recovering-data-and-types/"
+        },
+        {
+          "num": "42",
+          "name": "动态分析你自己的程序",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/42-dynamic-analysis-of-your-own-program/"
+        },
+        {
+          "num": "43",
+          "name": "字节码与托管格式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/43-bytecode-and-managed-formats/"
+        },
+        {
+          "num": "44",
+          "name": "二进制差异比较与符号执行",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/44-binary-diffing-and-symbolic-execution/"
+        },
+        {
+          "num": "45",
+          "name": "AI 辅助逆向工程",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering/"
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "title": "智能体工程",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "智能体循环",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/01-the-agent-loop/"
+        },
+        {
+          "num": "02",
+          "name": "ReWOO 与“规划—执行”模式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/02-rewoo-plan-and-execute/"
+        },
+        {
+          "num": "03",
+          "name": "Reflexion 与语言化强化学习",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/03-reflexion-verbal-rl/"
+        },
+        {
+          "num": "04",
+          "name": "思维树与 LATS",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/04-tree-of-thoughts-lats/"
+        },
+        {
+          "num": "05",
+          "name": "Self-Refine 与 CRITIC",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/05-self-refine-and-critic/"
+        },
+        {
+          "num": "06",
+          "name": "工具使用与函数调用",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/06-tool-use-and-function-calling/"
+        },
+        {
+          "num": "07",
+          "name": "智能体记忆：虚拟上下文与记忆分页",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/07-memory-virtual-context-memgpt/"
+        },
+        {
+          "num": "08",
+          "name": "记忆块与空闲时计算",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/08-memory-blocks-sleep-time-compute/"
+        },
+        {
+          "num": "09",
+          "name": "混合记忆：向量、图与键值存储",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/09-hybrid-memory-mem0/"
+        },
+        {
+          "num": "10",
+          "name": "技能库与终身学习（Voyager）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/10-skill-libraries-voyager/"
+        },
+        {
+          "num": "11",
+          "name": "使用 HTN 与进化搜索进行规划",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/11-planning-htn-and-evolutionary/"
+        },
+        {
+          "num": "12",
+          "name": "Anthropic 的工作流模式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/12-anthropic-workflow-patterns/"
+        },
+        {
+          "num": "13",
+          "name": "有状态图编排：持久执行与检查点",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/13-langgraph-stateful-graphs/"
+        },
+        {
+          "num": "14",
+          "name": "智能体的 Actor 模型",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/14-autogen-actor-model/"
+        },
+        {
+          "num": "15",
+          "name": "基于角色的智能体团队：角色、任务与流程",
+          "type": "build",
+          "lang": "Python",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/15-crewai-role-based-crews/"
+        },
+        {
+          "num": "16",
+          "name": "OpenAI Agents SDK：移交、护栏与追踪",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/16-openai-agents-sdk/"
+        },
+        {
+          "num": "17",
+          "name": "将运行框架作为库：子智能体与会话存储",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/17-claude-agent-sdk/"
+        },
+        {
+          "num": "18",
+          "name": "生产级智能体运行时",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/18-agno-and-mastra-runtimes/"
+        },
+        {
+          "num": "19",
+          "name": "基准测试：SWE-bench、GAIA 与 AgentBench",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/19-benchmarks-swebench-gaia/"
+        },
+        {
+          "num": "20",
+          "name": "基准测试：WebArena 与 OSWorld",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/20-benchmarks-webarena-osworld/"
+        },
+        {
+          "num": "21",
+          "name": "计算机操作：Claude、OpenAI CUA 与 Gemini",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/21-computer-use-agents/"
+        },
+        {
+          "num": "22",
+          "name": "语音智能体：Pipecat 与 LiveKit",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/22-voice-agents-pipecat-livekit/"
+        },
+        {
+          "num": "23",
+          "name": "OpenTelemetry GenAI 语义约定",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/23-otel-genai-conventions/"
+        },
+        {
+          "num": "24",
+          "name": "智能体可观测性：Langfuse、Phoenix 与 Opik",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/24-agent-observability-platforms/"
+        },
+        {
+          "num": "25",
+          "name": "多智能体辩论与协作",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/25-multi-agent-debate/"
+        },
+        {
+          "num": "26",
+          "name": "失效模式：智能体为什么会失败",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/26-failure-modes-agentic/"
+        },
+        {
+          "num": "27",
+          "name": "提示词注入与 PVE 防御",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/27-prompt-injection-defense/"
+        },
+        {
+          "num": "28",
+          "name": "编排模式：监督者、群体与分层",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/28-orchestration-patterns/"
+        },
+        {
+          "num": "29",
+          "name": "生产运行时：队列、事件与定时任务",
+          "type": "learn",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/29-production-runtimes/"
+        },
+        {
+          "num": "30",
+          "name": "以评估驱动智能体开发",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/30-eval-driven-agent-development/"
+        },
+        {
+          "num": "31",
+          "name": "智能体工作台：能力强的模型为何仍会失败",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/31-agent-workbench-why-models-fail/"
+        },
+        {
+          "num": "32",
+          "name": "最小化智能体工作台",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/32-minimal-agent-workbench/"
+        },
+        {
+          "num": "33",
+          "name": "把智能体指令变成可执行约束",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/33-instructions-as-executable-constraints/"
+        },
+        {
+          "num": "34",
+          "name": "仓库记忆与持久状态",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/34-repo-memory-and-state/"
+        },
+        {
+          "num": "35",
+          "name": "智能体初始化脚本",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/35-initialization-scripts/"
+        },
+        {
+          "num": "36",
+          "name": "范围契约与任务边界",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/36-scope-contracts/"
+        },
+        {
+          "num": "37",
+          "name": "运行时反馈循环",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/37-runtime-feedback-loops/"
+        },
+        {
+          "num": "38",
+          "name": "验证关卡",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/38-verification-gates/"
+        },
+        {
+          "num": "39",
+          "name": "审阅智能体：把构建与评判分开",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/39-reviewer-agent/"
+        },
+        {
+          "num": "40",
+          "name": "跨会话交接",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/40-multi-session-handoff/"
+        },
+        {
+          "num": "41",
+          "name": "在真实仓库中使用工作台",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/41-workbench-for-real-repos/"
+        },
+        {
+          "num": "42",
+          "name": "综合项目：交付可复用的智能体工作台",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/42-agent-workbench-capstone/"
+        },
+        {
+          "num": "43",
+          "name": "在智能体写代码前界定任务",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/43-frame-the-task-before-code/"
+        },
+        {
+          "num": "44",
+          "name": "制定有证据支撑的执行计划",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/44-plan-from-evidence/"
+        },
+        {
+          "num": "45",
+          "name": "隔离委派智能体工作并约定合并规则",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/45-delegate-with-isolation/"
+        },
+        {
+          "num": "46",
+          "name": "将每次智能体纠错转化为系统改进",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/46-turn-feedback-into-system/"
+        },
+        {
+          "num": "47",
+          "name": "先定义成果，再选择产出形式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/47-outcomes-before-output/"
+        },
+        {
+          "num": "48",
+          "name": "找到人们实际执行的工作流程",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/48-discover-the-real-workflow/"
+        },
+        {
+          "num": "49",
+          "name": "梳理假设，优先化解最大风险",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/49-map-assumptions-and-risk/"
+        },
+        {
+          "num": "50",
+          "name": "选择能影响决策的最小可测试单元",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/50-choose-the-smallest-testable-slice/"
+        },
+        {
+          "num": "51",
+          "name": "编写保留判断空间的规格说明",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/51-write-specifications-that-preserve-judgment/"
+        },
+        {
+          "num": "52",
+          "name": "在结果出现前设计成功指标",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/52-design-success-metrics/"
+        },
+        {
+          "num": "53",
+          "name": "有意识地选择原型、试点或生产部署",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/53-prototype-pilot-or-production/"
+        },
+        {
+          "num": "54",
+          "name": "建立有责任归属和退出机制的反馈棘轮",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/14-agent-engineering/54-build-the-feedback-ratchet/"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "title": "自主系统",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "从聊天机器人到长程任务智能体（METR）",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/01-long-horizon-agents/"
+        },
+        {
+          "num": "02",
+          "name": "STaR、V-STaR、Quiet-STaR：自学式推理",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/02-star-family-reasoning/"
+        },
+        {
+          "num": "03",
+          "name": "AlphaEvolve：进化式编程智能体",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/03-alphaevolve-evolutionary-coding/"
+        },
+        {
+          "num": "04",
+          "name": "达尔文—哥德尔机器：可自我修改的智能体",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/04-darwin-godel-machine/"
+        },
+        {
+          "num": "05",
+          "name": "AI Scientist v2：达到学术研讨会水平的研究",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/05-ai-scientist-v2/"
+        },
+        {
+          "num": "06",
+          "name": "自动化对齐研究（Anthropic AAR）",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/06-automated-alignment-research/"
+        },
+        {
+          "num": "07",
+          "name": "递归式自我改进：能力与对齐的权衡",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/07-recursive-self-improvement/"
+        },
+        {
+          "num": "08",
+          "name": "有边界的自我改进设计",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/08-bounded-self-improvement/"
+        },
+        {
+          "num": "09",
+          "name": "自主编程智能体全景：SWE-bench 与 CodeAct",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/09-coding-agent-landscape/"
+        },
+        {
+          "num": "10",
+          "name": "自主智能体的权限模式",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/10-claude-code-permission-modes/"
+        },
+        {
+          "num": "11",
+          "name": "浏览器智能体与间接提示词注入",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/11-browser-agents/"
+        },
+        {
+          "num": "12",
+          "name": "长时间运行智能体的持久执行",
+          "type": "learn",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/12-durable-execution/"
+        },
+        {
+          "num": "13",
+          "name": "行动预算、迭代上限与成本控制",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/13-cost-governors/"
+        },
+        {
+          "num": "14",
+          "name": "终止开关、断路器与金丝雀令牌",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/14-kill-switches-canaries/"
+        },
+        {
+          "num": "15",
+          "name": "人在回路：先提案、后提交",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/15-propose-then-commit/"
+        },
+        {
+          "num": "16",
+          "name": "检查点与回滚",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/16-checkpoints-rollback/"
+        },
+        {
+          "num": "17",
+          "name": "宪法式 AI 与规则覆盖",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/17-constitutional-ai/"
+        },
+        {
+          "num": "18",
+          "name": "Llama Guard 与输入输出分类",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/18-llama-guard/"
+        },
+        {
+          "num": "19",
+          "name": "Anthropic 负责任扩展政策 v3.0",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/19-anthropic-rsp/"
+        },
+        {
+          "num": "20",
+          "name": "OpenAI 准备度框架与 DeepMind FSF",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/20-openai-preparedness-deepmind-fsf/"
+        },
+        {
+          "num": "21",
+          "name": "METR 时间跨度与外部评估",
+          "type": "learn",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/21-metr-external-evaluation/"
+        },
+        {
+          "num": "22",
+          "name": "CAIS、CAISSI 与社会规模风险",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/15-autonomous-systems/22-cais-caisi-societal-risk/"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "title": "多智能体与群体智能",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "为什么需要多智能体",
+          "type": "learn",
+          "lang": "TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/01-why-multi-agent/"
+        },
+        {
+          "num": "02",
+          "name": "FIPA-ACL 的历史与言语行为",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/02-fipa-acl-heritage/"
+        },
+        {
+          "num": "03",
+          "name": "通信协议",
+          "type": "build",
+          "lang": "TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/03-communication-protocols/"
+        },
+        {
+          "num": "04",
+          "name": "多智能体基本模型",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/04-primitive-model/"
+        },
+        {
+          "num": "05",
+          "name": "监督者 / 编排者—工作者模式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/05-supervisor-orchestrator-pattern/"
+        },
+        {
+          "num": "06",
+          "name": "分层架构与任务分解漂移",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/06-hierarchical-architecture/"
+        },
+        {
+          "num": "07",
+          "name": "心智社会与多智能体辩论",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/07-society-of-mind-debate/"
+        },
+        {
+          "num": "08",
+          "name": "角色分工：规划者、批评者、执行者与验证者",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/08-role-specialization/"
+        },
+        {
+          "num": "09",
+          "name": "并行群体与网络化架构",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/09-parallel-swarm-networks/"
+        },
+        {
+          "num": "10",
+          "name": "群聊与发言者选择",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/10-group-chat-speaker-selection/"
+        },
+        {
+          "num": "11",
+          "name": "移交与例程：无状态编排",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/11-handoffs-and-routines/"
+        },
+        {
+          "num": "12",
+          "name": "A2A：智能体间协议",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/12-a2a-protocol/"
+        },
+        {
+          "num": "13",
+          "name": "共享记忆与黑板模式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/13-shared-memory-blackboard/"
+        },
+        {
+          "num": "14",
+          "name": "共识与拜占庭容错",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/14-consensus-and-bft/"
+        },
+        {
+          "num": "15",
+          "name": "投票、自洽性与辩论拓扑",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/15-voting-debate-topology/"
+        },
+        {
+          "num": "16",
+          "name": "协商与议价",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/16-negotiation-bargaining/"
+        },
+        {
+          "num": "17",
+          "name": "生成式智能体与涌现式模拟",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/17-generative-agents-simulation/"
+        },
+        {
+          "num": "18",
+          "name": "心智理论与涌现式协作",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/18-theory-of-mind-coordination/"
+        },
+        {
+          "num": "19",
+          "name": "群体优化：PSO 与 ACO",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/19-swarm-optimization-pso-aco/"
+        },
+        {
+          "num": "20",
+          "name": "多智能体强化学习：MADDPG、QMIX 与 MAPPO",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/20-marl-maddpg-qmix-mappo/"
+        },
+        {
+          "num": "21",
+          "name": "智能体经济：Token 激励与声誉",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/21-agent-economies/"
+        },
+        {
+          "num": "22",
+          "name": "生产扩展：队列、检查点与持久性",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/22-production-scaling-queues-checkpoints/"
+        },
+        {
+          "num": "23",
+          "name": "失效模式：MAST、群体思维与单一化",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/23-failure-modes-mast-groupthink/"
+        },
+        {
+          "num": "24",
+          "name": "评估与协作基准",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/24-evaluation-coordination-benchmarks/"
+        },
+        {
+          "num": "25",
+          "name": "案例研究与 2026 年最新进展",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/16-multi-agent-and-swarms/25-case-studies-2026-sota/"
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "title": "基础设施与生产部署",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "托管式 LLM 平台：Bedrock、Azure OpenAI 与 Vertex AI",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/01-managed-llm-platforms/"
+        },
+        {
+          "num": "02",
+          "name": "推理平台经济学：Fireworks、Together、Baseten 与 Modal",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/02-inference-platform-economics/"
+        },
+        {
+          "num": "03",
+          "name": "Kubernetes 上的 GPU 自动扩缩容：Karpenter 与 KAI Scheduler",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/03-gpu-autoscaling-kubernetes/"
+        },
+        {
+          "num": "04",
+          "name": "推理服务引擎内部机制：PagedAttention、连续批处理与分块预填充",
+          "type": "learn",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/04-vllm-serving-internals/"
+        },
+        {
+          "num": "05",
+          "name": "生产环境中的 EAGLE-3 推测解码",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/05-eagle3-speculative-decoding/"
+        },
+        {
+          "num": "06",
+          "name": "前缀缓存推理服务：RadixAttention 与 KV 复用",
+          "type": "learn",
+          "lang": "Python, TypeScript, Rust",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/06-sglang-radixattention/"
+        },
+        {
+          "num": "07",
+          "name": "面向硬件的推理编译：Blackwell 上的 FP8 与 NVFP4",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/07-tensorrt-llm-blackwell/"
+        },
+        {
+          "num": "08",
+          "name": "推理指标：TTFT、TPOT、ITL、Goodput 与 P99",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/08-inference-metrics-goodput/"
+        },
+        {
+          "num": "09",
+          "name": "生产级量化：AWQ、GPTQ、GGUF、FP8 与 NVFP4",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/09-production-quantization/"
+        },
+        {
+          "num": "10",
+          "name": "缓解无服务器 LLM 的冷启动",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/10-cold-start-mitigation/"
+        },
+        {
+          "num": "11",
+          "name": "多区域 LLM 服务与 KV 缓存局部性",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/11-multi-region-kv-locality/"
+        },
+        {
+          "num": "12",
+          "name": "边缘推理：ANE、Hexagon、WebGPU 与 Jetson",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/12-edge-inference/"
+        },
+        {
+          "num": "13",
+          "name": "选择 LLM 可观测性技术栈",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/13-llm-observability/"
+        },
+        {
+          "num": "14",
+          "name": "提示词缓存与语义缓存的经济性",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/14-prompt-semantic-caching/"
+        },
+        {
+          "num": "15",
+          "name": "批量 API：成为行业标准的五折价格",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/15-batch-apis/"
+        },
+        {
+          "num": "16",
+          "name": "模型路由：降低成本的基本手段",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/16-model-routing/"
+        },
+        {
+          "num": "17",
+          "name": "预填充与解码分离：NVIDIA Dynamo 与 llm-d",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/17-disaggregated-prefill-decode/"
+        },
+        {
+          "num": "18",
+          "name": "生产级推理服务栈：KV 卸载与缓存感知路由",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/18-vllm-production-stack-lmcache/"
+        },
+        {
+          "num": "19",
+          "name": "AI 网关：LiteLLM、Portkey、Kong 与 Bifrost",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/19-ai-gateways/"
+        },
+        {
+          "num": "20",
+          "name": "影子部署、金丝雀发布与渐进式上线",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/20-shadow-canary-progressive/"
+        },
+        {
+          "num": "21",
+          "name": "LLM 功能的 A/B 测试：GrowthBook 与 Statsig",
+          "type": "learn",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/21-ab-testing-llm-features/"
+        },
+        {
+          "num": "22",
+          "name": "LLM API 负载测试：k6、LLMPerf 与 GenAI-Perf",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/22-load-testing-llm-apis/"
+        },
+        {
+          "num": "23",
+          "name": "面向 AI 的 SRE：多智能体事件响应",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/23-sre-for-ai/"
+        },
+        {
+          "num": "24",
+          "name": "LLM 生产系统中的混沌工程",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/24-chaos-engineering-llm/"
+        },
+        {
+          "num": "25",
+          "name": "安全：密钥、PII 清理与审计日志",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/25-security-secrets-audit/"
+        },
+        {
+          "num": "26",
+          "name": "合规：SOC 2、HIPAA、GDPR、欧盟 AI 法案与 ISO 42001",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/26-compliance-frameworks/"
+        },
+        {
+          "num": "27",
+          "name": "面向 LLM 的 FinOps：单位经济性与多租户成本归因",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/27-finops-llms/"
+        },
+        {
+          "num": "28",
+          "name": "自托管推理服务选型：按硬件与规模匹配引擎",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/28-self-hosted-serving-selection/"
+        },
+        {
+          "num": "29",
+          "name": "模型演示界面：从函数到可分享的应用",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production/29-model-demo-interfaces/"
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "title": "伦理、安全与对齐",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "指令遵循作为对齐信号",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/01-instruction-following-alignment-signal/"
+        },
+        {
+          "num": "02",
+          "name": "奖励黑客与古德哈特定律",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/02-reward-hacking-goodhart/"
+        },
+        {
+          "num": "03",
+          "name": "直接偏好优化方法族",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/03-direct-preference-optimization-family/"
+        },
+        {
+          "num": "04",
+          "name": "谄媚行为如何被 RLHF 放大",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/04-sycophancy-rlhf-amplification/"
+        },
+        {
+          "num": "05",
+          "name": "宪法式 AI 与 RLAIF",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/05-constitutional-ai-rlaif/"
+        },
+        {
+          "num": "06",
+          "name": "内部优化（Mesa-Optimization）与欺骗性对齐",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/06-mesa-optimization-deceptive-alignment/"
+        },
+        {
+          "num": "07",
+          "name": "潜伏智能体：持续性欺骗",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/07-sleeper-agents-persistent-deception/"
+        },
+        {
+          "num": "08",
+          "name": "前沿模型的上下文内谋划",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/08-in-context-scheming-frontier-models/"
+        },
+        {
+          "num": "09",
+          "name": "伪装对齐",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/09-alignment-faking/"
+        },
+        {
+          "num": "10",
+          "name": "AI 控制：在系统试图规避时仍保持安全",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/10-ai-control-subversion/"
+        },
+        {
+          "num": "11",
+          "name": "可扩展监督与弱模型指导强模型",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/11-scalable-oversight-weak-to-strong/"
+        },
+        {
+          "num": "12",
+          "name": "红队测试：PAIR 与自动化攻击",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/12-red-teaming-pair-automated-attacks/"
+        },
+        {
+          "num": "13",
+          "name": "多样本越狱",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/13-many-shot-jailbreaking/"
+        },
+        {
+          "num": "14",
+          "name": "ASCII 艺术与视觉越狱",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/14-ascii-art-visual-jailbreaks/"
+        },
+        {
+          "num": "15",
+          "name": "间接提示词注入",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/15-indirect-prompt-injection/"
+        },
+        {
+          "num": "16",
+          "name": "红队工具：Garak、Llama Guard 与 PyRIT",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/16-red-team-tooling-garak-llamaguard-pyrit/"
+        },
+        {
+          "num": "17",
+          "name": "WMDP 与双重用途能力评估",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/17-wmdp-dual-use-evaluation/"
+        },
+        {
+          "num": "18",
+          "name": "前沿模型安全框架：RSP、PF 与 FSF",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/18-frontier-safety-frameworks-rsp-pf-fsf/"
+        },
+        {
+          "num": "19",
+          "name": "模型福利研究",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/19-model-welfare-research/"
+        },
+        {
+          "num": "20",
+          "name": "偏见与表征伤害",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/20-bias-representational-harm/"
+        },
+        {
+          "num": "21",
+          "name": "公平性标准：群体、个体与反事实",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/21-fairness-criteria-group-individual-counterfactual/"
+        },
+        {
+          "num": "22",
+          "name": "面向 LLM 的差分隐私",
+          "type": "build",
+          "lang": "Python, TypeScript, Julia",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/22-differential-privacy-for-llms/"
+        },
+        {
+          "num": "23",
+          "name": "水印：SynthID、Stable Signature 与 C2PA",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/23-watermarking-synthid-stable-signature-c2pa/"
+        },
+        {
+          "num": "24",
+          "name": "监管框架：欧盟、美国、英国与韩国",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/24-regulatory-frameworks-eu-us-uk-korea/"
+        },
+        {
+          "num": "25",
+          "name": "EchoLeak 与 AI 系统的 CVE",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/25-echoleak-cves-for-ai/"
+        },
+        {
+          "num": "26",
+          "name": "模型卡、系统卡与数据集卡",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/26-model-system-dataset-cards/"
+        },
+        {
+          "num": "27",
+          "name": "数据来源追溯与训练数据治理",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/27-data-provenance-training-governance/"
+        },
+        {
+          "num": "28",
+          "name": "对齐研究生态：MATS、Redwood、Apollo 与 METR",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/28-alignment-research-ecosystem/"
+        },
+        {
+          "num": "29",
+          "name": "内容审核系统：OpenAI、Perspective 与 Llama Guard",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/29-moderation-systems-openai-perspective-llamaguard/"
+        },
+        {
+          "num": "30",
+          "name": "双重用途风险：网络、生物、化学与核领域",
+          "type": "learn",
+          "lang": "Python, TypeScript",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/18-ethics-safety-alignment/30-dual-use-risk-cyber-bio-chem-nuclear/"
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "title": "综合项目",
+      "desc": "",
+      "items": [
+        {
+          "num": "01",
+          "name": "终端原生编程智能体",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P0 P5 P7 P10 P11 P13 P14 P15 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/01-terminal-native-coding-agent/"
+        },
+        {
+          "num": "02",
+          "name": "面向代码库的 RAG：跨仓库语义搜索",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P5 P7 P11 P13 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/02-rag-over-codebase/"
+        },
+        {
+          "num": "03",
+          "name": "实时语音助手（ASR → LLM → TTS）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P6 P7 P11 P13 P14 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/03-realtime-voice-assistant/"
+        },
+        {
+          "num": "04",
+          "name": "多模态文档问答：视觉优先",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P4 P5 P7 P11 P12 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/04-multimodal-document-qa/"
+        },
+        {
+          "num": "05",
+          "name": "自主研究智能体（AI Scientist 类）",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P0 P2 P3 P7 P10 P14 P15 P16 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/05-autonomous-research-agent/"
+        },
+        {
+          "num": "06",
+          "name": "面向 Kubernetes 的 DevOps 故障排查智能体",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P11 P13 P14 P15 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/06-devops-troubleshooting-agent/"
+        },
+        {
+          "num": "07",
+          "name": "端到端微调流水线",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P2 P3 P7 P10 P11 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/07-end-to-end-fine-tuning-pipeline/"
+        },
+        {
+          "num": "08",
+          "name": "生产级 RAG 聊天机器人：受监管领域",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P5 P7 P11 P12 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/08-production-rag-chatbot/"
+        },
+        {
+          "num": "09",
+          "name": "代码迁移智能体：仓库级升级",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P5 P7 P11 P13 P14 P15 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/09-code-migration-agent/"
+        },
+        {
+          "num": "10",
+          "name": "多智能体软件工程团队",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P11 P13 P14 P15 P16 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/10-multi-agent-software-team/"
+        },
+        {
+          "num": "11",
+          "name": "LLM 可观测性与评估仪表盘",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "track": "P11 P13 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/11-llm-observability-dashboard/"
+        },
+        {
+          "num": "12",
+          "name": "视频理解流水线：从场景到问答",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P4 P6 P7 P11 P12 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/12-video-understanding-pipeline/"
+        },
+        {
+          "num": "13",
+          "name": "具备注册表与治理机制的无状态 MCP 服务器",
+          "type": "build",
+          "lang": "Python, TypeScript, Go",
+          "track": "P11 P13 P14 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/13-mcp-server-with-registry/"
+        },
+        {
+          "num": "14",
+          "name": "推测解码推理服务器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P3 P7 P10 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/14-speculative-decoding-server/"
+        },
+        {
+          "num": "15",
+          "name": "宪法式安全测试框架与红队演练环境",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P10 P11 P13 P14 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/15-constitutional-safety-harness/"
+        },
+        {
+          "num": "16",
+          "name": "从 GitHub Issue 到 PR 的自主智能体",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P11 P13 P14 P15 P17",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/16-github-issue-to-pr-agent/"
+        },
+        {
+          "num": "17",
+          "name": "自适应多模态个人 AI 导师",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "P5 P6 P11 P12 P14 P17 P18",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/17-personal-ai-tutor/"
+        },
+        {
+          "num": "20",
+          "name": "智能体运行框架的循环契约",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/20-agent-harness-loop-contract/"
+        },
+        {
+          "num": "21",
+          "name": "带 Schema 验证的工具注册表",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/21-tool-registry-schema-validation/"
+        },
+        {
+          "num": "22",
+          "name": "基于换行分隔 stdio 的 JSON-RPC 2.0 传输",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/22-jsonrpc-stdio-transport/"
+        },
+        {
+          "num": "23",
+          "name": "函数调用分发器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/23-function-call-dispatcher/"
+        },
+        {
+          "num": "24",
+          "name": "“规划—执行”控制流",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/24-plan-execute-control-flow/"
+        },
+        {
+          "num": "25",
+          "name": "验证关卡与观察预算",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/25-verification-gates-observation-budget/"
+        },
+        {
+          "num": "26",
+          "name": "带拒绝列表与路径隔离的沙盒运行器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/26-sandbox-runner-denylist/"
+        },
+        {
+          "num": "27",
+          "name": "基于固定任务的评估框架",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/27-eval-harness-fixture-tasks/"
+        },
+        {
+          "num": "28",
+          "name": "基于 OTel GenAI Span 与 Prometheus 指标的可观测性",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/28-observability-otel-traces/"
+        },
+        {
+          "num": "29",
+          "name": "在运行框架上完成端到端编程任务",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "A. 智能体运行框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/29-end-to-end-coding-task-demo/"
+        },
+        {
+          "num": "30",
+          "name": "从零实现 BPE 分词器",
+          "type": "build",
+          "lang": "Python, TypeScript, Rust",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/30-bpe-tokenizer-from-scratch/"
+        },
+        {
+          "num": "31",
+          "name": "使用滑动窗口的分词数据集",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/31-tokenized-dataset-sliding-window/"
+        },
+        {
+          "num": "32",
+          "name": "Token 嵌入与位置嵌入",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/32-token-positional-embeddings/"
+        },
+        {
+          "num": "33",
+          "name": "多头自注意力",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/33-multihead-self-attention/"
+        },
+        {
+          "num": "34",
+          "name": "从零实现 Transformer 模块",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/34-transformer-block/"
+        },
+        {
+          "num": "35",
+          "name": "组装 GPT 模型",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/35-gpt-model-assembly/"
+        },
+        {
+          "num": "36",
+          "name": "训练循环与评估",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/36-training-loop-eval/"
+        },
+        {
+          "num": "37",
+          "name": "加载预训练权重",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/37-loading-pretrained-weights/"
+        },
+        {
+          "num": "38",
+          "name": "更换分类头并微调分类器",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/38-classifier-finetuning/"
+        },
+        {
+          "num": "39",
+          "name": "监督式指令微调",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/39-instruction-tuning-sft/"
+        },
+        {
+          "num": "40",
+          "name": "从零实现直接偏好优化",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/40-dpo-from-scratch/"
+        },
+        {
+          "num": "41",
+          "name": "完整评估流水线",
+          "type": "build",
+          "lang": "Python",
+          "track": "B. NLP 与 LLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/41-eval-pipeline/"
+        },
+        {
+          "num": "42",
+          "name": "大规模语料下载器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/42-large-corpus-downloader/"
+        },
+        {
+          "num": "43",
+          "name": "HDF5 分词语料",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/43-hdf5-tokenized-corpus/"
+        },
+        {
+          "num": "44",
+          "name": "带线性预热的余弦学习率",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/44-cosine-lr-warmup/"
+        },
+        {
+          "num": "45",
+          "name": "梯度裁剪与混合精度",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/45-gradient-clipping-amp/"
+        },
+        {
+          "num": "46",
+          "name": "梯度累积",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/46-gradient-accumulation/"
+        },
+        {
+          "num": "47",
+          "name": "保存检查点并恢复训练",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/47-checkpoint-save-resume/"
+        },
+        {
+          "num": "48",
+          "name": "从零实现分布式数据并行与 FSDP",
+          "type": "build",
+          "lang": "Python",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/48-distributed-fsdp-ddp/"
+        },
+        {
+          "num": "49",
+          "name": "语言模型评估框架",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "C. 端到端训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/49-lm-eval-harness/"
+        },
+        {
+          "num": "50",
+          "name": "假设生成器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/50-hypothesis-generator/"
+        },
+        {
+          "num": "51",
+          "name": "文献检索",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/51-literature-retrieval/"
+        },
+        {
+          "num": "52",
+          "name": "实验运行器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/52-experiment-runner/"
+        },
+        {
+          "num": "53",
+          "name": "结果评估器",
+          "type": "build",
+          "lang": "Python",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/53-result-evaluator/"
+        },
+        {
+          "num": "54",
+          "name": "论文写作器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/54-paper-writer/"
+        },
+        {
+          "num": "55",
+          "name": "批评与修正循环",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/55-critic-loop/"
+        },
+        {
+          "num": "56",
+          "name": "迭代调度器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/56-iteration-scheduler/"
+        },
+        {
+          "num": "57",
+          "name": "端到端研究演示",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "D. 自动化研究",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/57-end-to-end-research-demo/"
+        },
+        {
+          "num": "58",
+          "name": "视觉编码器的图像块",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/58-vision-encoder-patches/"
+        },
+        {
+          "num": "59",
+          "name": "视觉 Transformer 编码器",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/59-vit-transformer/"
+        },
+        {
+          "num": "60",
+          "name": "用于模态对齐的投影层",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/60-projection-layer-modality-align/"
+        },
+        {
+          "num": "61",
+          "name": "交叉注意力融合",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/61-cross-attention-fusion/"
+        },
+        {
+          "num": "62",
+          "name": "视觉语言预训练",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/62-vision-language-pretraining/"
+        },
+        {
+          "num": "63",
+          "name": "多模态评估",
+          "type": "build",
+          "lang": "Python",
+          "track": "E. 多模态 VLM",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/63-multimodal-eval/"
+        },
+        {
+          "num": "64",
+          "name": "切块策略对比",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/64-chunking-strategies-advanced/"
+        },
+        {
+          "num": "65",
+          "name": "结合 BM25 与密集嵌入的混合检索",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/65-hybrid-retrieval-bm25-dense/"
+        },
+        {
+          "num": "66",
+          "name": "交叉编码器重排序器",
+          "type": "build",
+          "lang": "Python",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/66-reranker-cross-encoder/"
+        },
+        {
+          "num": "67",
+          "name": "查询改写：HyDE、多查询与问题分解",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/67-query-rewriting-hyde/"
+        },
+        {
+          "num": "68",
+          "name": "RAG 评估：精确率、召回率、MRR、nDCG、忠实度与答案相关性",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/68-rag-eval-precision-recall/"
+        },
+        {
+          "num": "69",
+          "name": "端到端 RAG 系统",
+          "type": "build",
+          "lang": "Python",
+          "track": "F. 高级 RAG",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/69-end-to-end-rag-system/"
+        },
+        {
+          "num": "70",
+          "name": "任务规格格式",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/70-task-spec-format/"
+        },
+        {
+          "num": "71",
+          "name": "经典评估指标",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/71-classical-metrics/"
+        },
+        {
+          "num": "72",
+          "name": "代码执行指标",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/72-code-exec-metric/"
+        },
+        {
+          "num": "73",
+          "name": "困惑度与校准",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/73-perplexity-calibration/"
+        },
+        {
+          "num": "74",
+          "name": "排行榜汇总",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/74-leaderboard-aggregation/"
+        },
+        {
+          "num": "75",
+          "name": "端到端评估运行器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "G. 评估框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/75-end-to-end-eval-runner/"
+        },
+        {
+          "num": "76",
+          "name": "从零实现集合通信操作",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/76-collective-ops-from-scratch/"
+        },
+        {
+          "num": "77",
+          "name": "从零实现 DDP 数据并行",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/77-data-parallel-ddp/"
+        },
+        {
+          "num": "78",
+          "name": "ZeRO 优化器状态分片",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/78-zero-parameter-sharding/"
+        },
+        {
+          "num": "79",
+          "name": "流水线并行与气泡分析",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/79-pipeline-parallel/"
+        },
+        {
+          "num": "80",
+          "name": "分片检查点与原子恢复",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/80-checkpoint-sharded-resume/"
+        },
+        {
+          "num": "81",
+          "name": "端到端分布式训练",
+          "type": "build",
+          "lang": "Python",
+          "track": "H. 分布式训练",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/81-end-to-end-distributed-train/"
+        },
+        {
+          "num": "82",
+          "name": "越狱方式分类",
+          "type": "build",
+          "lang": "Python",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/82-jailbreak-taxonomy/"
+        },
+        {
+          "num": "83",
+          "name": "提示词注入检测器",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/83-prompt-injection-detector/"
+        },
+        {
+          "num": "84",
+          "name": "拒绝回答评估",
+          "type": "build",
+          "lang": "Python",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/84-refusal-evaluation/"
+        },
+        {
+          "num": "85",
+          "name": "内容分类器集成",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/85-content-classifier-integration/"
+        },
+        {
+          "num": "86",
+          "name": "宪法式规则引擎",
+          "type": "build",
+          "lang": "Python",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/86-constitutional-rules-engine/"
+        },
+        {
+          "num": "87",
+          "name": "端到端安全关卡",
+          "type": "build",
+          "lang": "Python, TypeScript",
+          "track": "I. 安全测试框架",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects/87-end-to-end-safety-gate/"
+        }
+      ]
+    }
+  ]
+}

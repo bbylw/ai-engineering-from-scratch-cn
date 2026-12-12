@@ -1,0 +1,24 @@
+{
+  "name": "ai-engineering-from-scratch-cn",
+  "version": "2.0.0",
+  "private": true,
+  "description": "从零开始的 AI 工程——中文课程站",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "check": "vp check",
+    "sync:upstream": "node scripts/sync-upstream.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite-plus": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "packageManager": "pnpm@12.29.0"
+}
