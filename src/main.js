@@ -38,16 +38,16 @@ function renderPhases() {
         >
           <span class="phase-header-left">
             <span class="phase-number" aria-hidden="true">${phase.num}</span>
-            <span class="min-w-0">
-              <span class="phase-title">${esc(phase.title)}</span>
-              <span class="phase-desc">${esc(phase.desc)}</span>
+            <span class="phase-title-block">
+              <span class="phase-title" title="${esc(phase.title)}">${esc(phase.title)}</span>
+              ${phase.desc ? `<span class="phase-desc">${esc(phase.desc)}</span>` : ""}
             </span>
             <span class="phase-lesson-count">${phase.items.length} 节课</span>
           </span>
           <svg class="phase-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
       </h3>
-      <div class="phase-body" id="${bodyId}" role="region" aria-labelledby="${headerId}">
+      <div class="phase-body" id="${bodyId}" role="region" aria-labelledby="${headerId}" inert>
         <div class="phase-body-inner">
           <div class="table-scroll" tabindex="0" aria-label="${esc(phase.title)}课程表">
           <table class="lesson-table">
@@ -96,16 +96,19 @@ function renderLessons(accordion, phase) {
 // ---- Toggle phase accordion (grid-template-rows animation, no scrollHeight) ----
 function togglePhase(accordion, phase, event) {
   const header = accordion.querySelector(".phase-header");
+  const body = accordion.querySelector(".phase-body");
   const isOpen = accordion.classList.contains("open");
 
   if (isOpen && event?.type === "click") {
     accordion.classList.remove("open");
+    body.inert = true;
     header.setAttribute("aria-expanded", "false");
     return;
   }
   if (isOpen) return;
 
   renderLessons(accordion, phase);
+  body.inert = false;
   accordion.classList.add("open");
   header.setAttribute("aria-expanded", "true");
 }
